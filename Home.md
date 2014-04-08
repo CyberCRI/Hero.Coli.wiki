@@ -1,1 +1,1 @@
-Welcome to the DSynBio_reloaded wiki!
+Welcome to the Hero.Coli wiki!
