@@ -1,5 +1,4 @@
-Simulator description
----------------------
+###Simulator description
 
 Hero.Coli's mechanics are not simply based on abilities linked to devices, but more deeply on a chemical simulator.
 
