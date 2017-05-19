@@ -1,0 +1,12 @@
+In the Interface scene, here are the steps required to add the new menu entry XXXX:
+- add XXXXMainMenuItemArray component on game object to contain new menu entry subentries
+- add this array to MainMenuManager's array private variable
+- add XXXXButton under YYYYItems
+- add component XXXX(Options)MainMenuItem to it
+- edit YYYYItems list of MainMenuItems to add new entry
+- add MainMenuManager.MainMenuScreen.XXXX in MainMenuManager
+- fix the BackMainMenuItem as they have fields on enums with indices that will be changed
+- add subentries XXXX(Option)MainMenuItem
+- create XXXXItems variable in MainMenuManager
+- create localization key MENU.XXXX
+- RedMetrics events in TrackingEvent & TrackingEventData
